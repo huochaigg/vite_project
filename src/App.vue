@@ -20,59 +20,80 @@ import { ref } from 'vue'
 const count = ref<number>(0)
 </script>
 
-<style scoped>
+<style scoped lang="scss">
+// 导入变量和混合宏
+@import './styles/variables.scss';
+@import './styles/mixins.scss';
+
 .container {
   text-align: center;
-  padding: 2rem;
+  padding: $spacing-xl;
 }
 
 h1 {
-  color: #42b883;
+  color: $success-color;
   font-size: 3rem;
-  margin-bottom: 1rem;
+  margin-bottom: $spacing-md;
 }
 
 .subtitle {
   color: #666;
   font-size: 1.2rem;
-  margin-bottom: 2rem;
+  margin-bottom: $spacing-xl;
 }
 
 .card {
   background: #f9f9f9;
-  border-radius: 8px;
-  padding: 2rem;
-  margin: 2rem auto;
+  border-radius: $border-radius-lg;
+  padding: $spacing-xl;
+  margin: $spacing-xl auto;
   max-width: 400px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  
+  // 使用嵌套和伪类
+  &:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+  }
+  
+  p {
+    margin-bottom: $spacing-md;
+  }
 }
 
 button {
-  background: #42b883;
+  background: $success-color;
   color: white;
   border: none;
-  padding: 0.75rem 1.5rem;
-  border-radius: 4px;
+  padding: $spacing-md $spacing-lg;
+  border-radius: $border-radius-md;
   font-size: 1rem;
   cursor: pointer;
-  transition: background 0.3s;
-}
-
-button:hover {
-  background: #35a372;
+  transition: all 0.3s;
+  
+  // 使用嵌套选择器
+  &:hover {
+    background: darken($success-color, 10%);
+    transform: scale(1.05);
+  }
+  
+  &:active {
+    transform: scale(0.98);
+  }
 }
 
 code {
   background: #f3f3f3;
-  padding: 0.2rem 0.4rem;
-  border-radius: 4px;
+  padding: $spacing-xs $spacing-sm;
+  border-radius: $border-radius-md;
   font-family: 'Courier New', monospace;
   color: #e83e8c;
 }
 
 .tip {
-  color: #888;
-  margin-top: 2rem;
+  color: $info-color;
+  margin-top: $spacing-xl;
 }
 </style>
 
