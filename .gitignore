@@ -23,4 +23,11 @@ dist-ssr
 *.sln
 *.sw?
 
+.DS_Store
+coverage/
+
+*.swp
+*.swo
+.env.local
+.env.*.local
 
