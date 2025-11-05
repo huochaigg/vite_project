@@ -14,6 +14,19 @@ export default defineConfig({
   },
   resolve: {
     extensions: ['.mjs', '.js', '.ts', '.jsx', '.tsx', '.json', '.vue']
+  },
+  css: {
+    preprocessorOptions: {
+      scss: {
+        // 自动导入全局变量和 mixins
+        additionalData: `
+          @import "./src/styles/variables.scss";
+          @import "./src/styles/mixins.scss";
+        `,
+        // 使用新的 sass API（推荐）
+        api: 'modern-compiler'
+      }
+    }
   }
 })
 

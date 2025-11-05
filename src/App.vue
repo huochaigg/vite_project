@@ -21,10 +21,6 @@ const count = ref<number>(0)
 </script>
 
 <style scoped lang="scss">
-// 导入变量和混合宏
-@import './styles/variables.scss';
-@import './styles/mixins.scss';
-
 .container {
   text-align: center;
   padding: $spacing-xl;
