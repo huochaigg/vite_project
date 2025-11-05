@@ -19,10 +19,7 @@ export default defineConfig({
     preprocessorOptions: {
       scss: {
         // 自动导入全局变量和 mixins
-        additionalData: `
-          @import "./src/styles/variables.scss";
-          @import "./src/styles/mixins.scss";
-        `,
+        additionalData: `@use "@/styles/main.scss" as *;`,
         // 使用新的 sass API（推荐）
         api: 'modern-compiler'
       }

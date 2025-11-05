@@ -1,6 +1,6 @@
 // 导入变量和混合
-@import './variables.scss';
-@import './mixins.scss';
+@forward "variables";
+@forward "mixins";
 
 // 全局样式
 * {
