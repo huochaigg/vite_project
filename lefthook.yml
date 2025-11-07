@@ -1,0 +1,44 @@
+# Lefthook 配置文件
+# 参考：https://github.com/evilmartians/lefthook
+
+# 提交前检查
+pre-commit:
+  parallel: true
+  commands:
+    # 格式化和检查 Vue 文件
+    lint-vue:
+      glob: '*.vue'
+      run: pnpm prettier --write {staged_files} && pnpm eslint --cache --fix {staged_files}
+
+    # 格式化和检查 TypeScript/JavaScript 文件
+    lint-ts:
+      glob: '*.{ts,tsx,js,jsx}'
+      run: pnpm prettier --write {staged_files} && pnpm eslint --cache --fix {staged_files}
+
+    # 格式化 JSON 文件
+    lint-json:
+      glob: '*.json'
+      run: pnpm prettier --write {staged_files}
+
+    # 格式化 Markdown 文件
+    lint-md:
+      glob: '*.md'
+      run: pnpm prettier --write {staged_files}
+
+    # 格式化 CSS/SCSS 文件
+    lint-style:
+      glob: '*.{css,scss,sass,less}'
+      run: pnpm prettier --write {staged_files}
+
+# 提交信息检查
+commit-msg:
+  commands:
+    commitlint:
+      run: pnpm commitlint --edit {1}
+
+# 代码合并后自动安装依赖
+post-merge:
+  commands:
+    install:
+      run: pnpm install
+

@@ -1,0 +1,10 @@
+# pnpm workspace 配置
+# https://pnpm.io/workspaces
+
+packages:
+  # 内部配置包
+  - 'internal/*'
+  # 组件库包（预留，将来使用）
+  # - 'packages/*'
+  # 应用/示例（预留，将来使用）
+  # - 'apps/*'

@@ -1,7 +1,8 @@
 {
-  "name": "vite-vue3-elementui-project",
+  "name": "vite-vue3-component-library",
   "version": "0.0.1",
-  "description": "A Vue3 + ElementUI component library",
+  "description": "A Vue3 component library template with ESLint, Prettier, Commitlint, and Lefthook",
+  "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -12,12 +13,16 @@
     "lint": "eslint . --cache",
     "lint:fix": "eslint . --cache --fix",
     "format": "prettier --write .",
-    "check": "pnpm type-check && pnpm lint"
+    "check": "pnpm type-check && pnpm lint",
+    "commitlint": "commitlint --edit",
+    "prepare": "lefthook install"
   },
   "dependencies": {
     "vue": "^3.4.0"
   },
   "devDependencies": {
+    "@commitlint/cli": "^20.1.0",
+    "@commitlint/config-conventional": "^20.0.0",
     "@eslint/js": "^9.39.1",
     "@types/node": "^24.10.0",
     "@typescript-eslint/eslint-plugin": "^8.46.3",
@@ -31,6 +36,7 @@
     "eslint-plugin-prettier": "^5.5.4",
     "eslint-plugin-vue": "^10.5.1",
     "globals": "^16.5.0",
+    "lefthook": "^2.0.2",
     "postcss": "^8.5.6",
     "postcss-load-config": "^6.0.1",
     "postcss-preset-env": "^10.4.0",

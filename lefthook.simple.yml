@@ -1,0 +1,16 @@
+# 简化版 Lefthook 配置（如果标准版有问题使用这个）
+# 使用方法：重命名 lefthook.yml 为 lefthook.yml.backup
+#          重命名 lefthook.simple.yml 为 lefthook.yml
+#          运行 pnpm lefthook install
+
+pre-commit:
+  commands:
+    format:
+      run: pnpm prettier --write --ignore-unknown {staged_files}
+      stage_fixed: true
+
+commit-msg:
+  commands:
+    commitlint:
+      run: pnpm commitlint --edit {1}
+
