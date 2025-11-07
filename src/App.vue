@@ -24,6 +24,12 @@ const count = ref<number>(0)
 .container {
   text-align: center;
   padding: $spacing-xl;
+  // 测试 PostCSS - 以下属性需要浏览器前缀
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  user-select: none;
+  backdrop-filter: blur(10px);
 }
 
 h1 {
@@ -70,7 +76,7 @@ button {
   
   // 使用嵌套选择器
   &:hover {
-    background: darken($success-color, 10%);
+    background: color.adjust($success-color, $lightness: -10%);
     transform: scale(1.05);
   }
   
