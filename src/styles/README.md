@@ -32,7 +32,7 @@ src/styles/
 
 .my-component {
   padding: $spacing-lg;
-  
+
   .title {
     color: $primary-color;
     @include text-ellipsis(2);
@@ -47,15 +47,15 @@ src/styles/
 .button {
   padding: $spacing-md;
   background-color: $primary-color;
-  
+
   &:hover {
     opacity: 0.8;
   }
-  
+
   &--large {
     padding: $spacing-lg;
   }
-  
+
   &--small {
     padding: $spacing-sm;
   }
@@ -81,7 +81,7 @@ src/styles/
 ```scss
 .container {
   @include flex-center;
-  
+
   @include respond-to('md') {
     flex-direction: column;
   }
@@ -95,6 +95,7 @@ src/styles/
 ## 可用的变量
 
 ### 颜色
+
 - `$primary-color`
 - `$success-color`
 - `$warning-color`
@@ -102,6 +103,7 @@ src/styles/
 - `$info-color`
 
 ### 间距
+
 - `$spacing-xs`: 4px
 - `$spacing-sm`: 8px
 - `$spacing-md`: 16px
@@ -109,6 +111,7 @@ src/styles/
 - `$spacing-xl`: 32px
 
 ### 边框圆角
+
 - `$border-radius-sm`: 2px
 - `$border-radius-md`: 4px
 - `$border-radius-lg`: 8px
@@ -116,14 +119,17 @@ src/styles/
 ## 可用的混合宏
 
 ### 布局相关
+
 - `@include flex-center` - 水平垂直居中
 - `@include flex-between` - 两端对齐
 - `@include clearfix` - 清除浮动
 
 ### 文字相关
+
 - `@include text-ellipsis($lines)` - 文字省略
 
 ### 响应式
+
 - `@include respond-to('xs')` - 小于 480px
 - `@include respond-to('sm')` - 小于 768px
 - `@include respond-to('md')` - 小于 992px
@@ -135,4 +141,3 @@ src/styles/
 2. 使用 `scoped` 属性来限定样式作用域
 3. 可以根据项目需求自定义 `variables.scss` 和 `mixins.scss`
 4. Vite 已经内置了对 Sass 的支持，无需额外配置
-

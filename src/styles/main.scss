@@ -1,6 +1,6 @@
 // 导入变量和混合
-@forward "variables";
-@forward "mixins";
+@forward 'variables';
+@forward 'mixins';
 
 // 全局样式
 * {
@@ -19,4 +19,3 @@ body {
   min-height: 100vh;
   @include flex-center;
 }
-

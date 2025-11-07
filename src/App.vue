@@ -8,16 +8,18 @@
         <button @click="count++">点击我</button>
       </div>
       <p class="tip">
-        编辑 <code>src/App.vue</code> 文件即可开始开发
+        编辑
+        <code>src/App.vue</code>
+        文件即可开始开发
       </p>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue'
+import { ref } from 'vue';
 
-const count = ref<number>(0)
+const count = ref<number>(0);
 </script>
 
 <style scoped lang="scss">
@@ -52,13 +54,13 @@ h1 {
   max-width: 400px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   transition: all 0.3s ease;
-  
+
   // 使用嵌套和伪类
   &:hover {
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
     transform: translateY(-2px);
   }
-  
+
   p {
     margin-bottom: $spacing-md;
   }
@@ -73,13 +75,13 @@ button {
   font-size: 1rem;
   cursor: pointer;
   transition: all 0.3s;
-  
+
   // 使用嵌套选择器
   &:hover {
     background: color.adjust($success-color, $lightness: -10%);
     transform: scale(1.05);
   }
-  
+
   &:active {
     transform: scale(0.98);
   }
@@ -98,5 +100,3 @@ code {
   margin-top: $spacing-xl;
 }
 </style>
-
-
